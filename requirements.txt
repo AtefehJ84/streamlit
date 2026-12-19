@@ -1,0 +1,8 @@
+# Quick Vital Signs Check - dependencies (Python 3.10 or newer)
+# Install:  pip install -r requirements.txt
+# Run:      streamlit run vitals_app.py
+# Full step-by-step guide (Persian): README_FA.md
+# Tested with: streamlit 1.68, pandas 3.0, altair 6.4
+streamlit>=1.40
+pandas>=2.0
+altair>=5.0
